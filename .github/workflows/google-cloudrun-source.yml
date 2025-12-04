@@ -35,6 +35,20 @@ on:
       - '"main"'
 
 env:
+
+Google_credentials=secrets
+"type": "service_account",
+  "project_id": "trans-vehicle-475521-b8",
+  "private_key_id": "fb2b4de3f77815f096cf7bd76b2dbf9abdd1e7a0",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvgIBADANBgkqhkiG9w0BAQEFAASCBKgwggSkAgEAAoIBAQC00sNwrv/BlIKK\nGmGagQZxYhiW/j79/TlsEFSaNnuszAImiHna0dz2/Nlgg+J5iq87ynCAbwJAiXPf\n9HoIeuGdMZRL6sc+acK15OOQnTQwJp3hsjZ80GBvzMmBS5otpst9K40/VSLKOHjY\nl84K/vs96qzHEg0aKp5sIvhAeNMxlqEFqTccTO3AQmd72vPCF28ZCa3A/eQDofvb\nWGTSCcTzcpjLig3OLoxearueUmvXigcJIPa6UYe2ZQCLKSttmZBSV8PSjte8dXut\nsuM2e0P6OpgCirrmgHkNp95BJRU7V5WG2Vcq6v+kClhJqdUyh1B6C3vlQvExDjcB\nDPvpAOGNAgMBAAECggEARkaVc5Fnz9XGiCLppREZLm7IDMLiO3czXnbYUpjzJvyg\np1YqOauPe6RYXWTUW5VVNmEeqSO7ldZ15OfQl8QeNCglMP4dknmrFWNQOA+IzV/s\nw18uQwL/P+QwumHmGXD2K/8FpcQSQdKB0PfquaZQgcdXgATZd75xlKhgoDn1JpNx\nwYAUz6Fh+UyJNZy4w1FvZhaFaLiW8VoCkDSTnKPalKXkgwBny71cEK89Gl9QcD/Y\n/I2vBeu4n5Vy2qlH0pPcaPNqEE8DzaVsCSvlYBGjdXZmm3cWE9fJ88PPdw6RhypV\nlv8rNZHiY3nUFuarRUjhGPRM0+aTGI73CG4SJyR4FwKBgQD3Y2DKlhv4Ztj6ZpQZ\nmGcclSJ90fqWVcurBfEoRELMQDSVWsiuEtCVMyOFdFxDL1C+p3spkyxRhvf9m+E3\nTzDyuyRoQ+xlyesKPuJDWO/LeKi4Lff0bkiSlCJFroJq799HA8XVmi6fLpGhrmYv\nqjqhfM9i8IDcubXuLXD6C/rqnwKBgQC7Hi+yGqKeB96F+4rSgPK8ciTf03QY7YPH\nckunYc4di+nfBv29yUaejiueft3sUPWfhKnAJq45bHBRndpRtB/JjMUE86t8Fkyn\nWYSUTqq6g5dpYe0sEHHbAtvlLoDomketmtBN2fSOcBeXYuLviD9uxWDTURnqD3Lc\n7o3+3bcwUwKBgQC7TwZZPWC+Knj81rAp1Qe1T4HHDDaUny9PNXeLimudJLvrnco2\nas59OTQa9qhowil7wWlyaBl1PSEFZ4IVk6M3FdUSEOOrij+pCUXdwjgFsjzk/wEv\nlFTkjr6ITgI3H5nJtiSTf2LvaZ4gceCzFEvCO7L2cazP8ti6FrPkzy9TdwKBgBCH\nSRVFbwngjhJttsSDaW2l84Xl6sJs8JAEk5Q0en13p2/w8Sb7iYZl7opwkG/Ycunl\nUQ1NHWSrJHzBIdDHxWsLSTf3wjUSzzCVIrXrAP+6sfw4DzguN7Bt3ziuU+q3/g7i\ntvW5g/W1BxBzRrJ76YaCXtwrtMtNFAtZ8ycJNK5LAoGBAMDqoYtMMjhD78iu9RJb\nU2/VMQSeSwcM8DgcbF5vnRAzWUA+MwUz+RPovqji/5RPRD6wpuBaiwxO8BtqeS9o\nKofWK+2ZlbzpIdL3/DYRkUNmpCScZlSq8iQRd5sjGFTa4dzkdNCA4w1xYeidUgt/\nC+81Wfpzck5Uwme40qswaG0W\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@trans-vehicle-475521-b8.iam.gserviceaccount.com",
+  "client_id": "100016313283589073774",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40trans-vehicle-475521-b8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
   PROJECT_ID: 'my-project' # trans-vehicle-475521-b8
   REGION: 'us-central1' 
   SERVICE: 'my-service' firebase-adminsdk-fbsvc@trans-vehicle-475521-b8.iam.gserviceaccount.com
@@ -73,3 +87,505 @@ jobs:
       - name: 'Show output'
         run: |-
           echo ${{ steps.deploy.outputs.url }}
+```javascript
+// ============================================
+// FILE 5: HighLifeStudio.jsx (COMPLETE INTEGRATED FRONTEND)
+// ============================================
+
+import React, { useState, useRef, useEffect } from 'react';
+import { Play, Pause, Upload, Heart, Share2, TrendingUp, Users, DollarSign, Eye, Music, BarChart3, Plus, X, Edit, Trash2, Download, MessageCircle, Repeat } from 'lucide-react';
+
+const HighLifeStudio = () => {
+  // ============================================
+  // BACKEND API CONFIGURATION
+  // ============================================
+  // REPLACE THIS URL WITH YOUR DEPLOYED BACKEND URL
+  const API_URL = 'https://your-app.railway.app';  // ← CHANGE THIS AFTER DEPLOYMENT
+
+  const [currentView, setCurrentView] = useState('home');
+  const [tracks, setTracks] = useState([]);
+  const [currentTrack, setCurrentTrack] = useState(null);
+  const [isPlaying, setIsPlaying] = useState(false);
+  const [currentTime, setCurrentTime] = useState(0);
+  const [duration, setDuration] = useState(0);
+  const audioRef = useRef(new Audio());
+  const [waveformData, setWaveformData] = useState(Array(100).fill(0).map(() => Math.random() * 100));
+  const [isLoading, setIsLoading] = useState(false);
+
+  const [stats] = useState({
+    totalPlays: 58226,
+    totalFollowers: 8934,
+    totalLikes: 3171,
+    totalRevenue: 10538.28,
+    monthlyGrowth: 23.5,
+    averagePlayTime: '3:24'
+  });
+
+  const [uploadData, setUploadData] = useState({
+    title: '',
+    file: null,
+    fileName: '',
+    artwork: null,
+    genre: 'Hip Hop'
+  });
+
+  // ============================================
+  // LOAD TRACKS FROM SERVER ON APP START
+  // ============================================
+  useEffect(() => {
+    const loadTracks = async () => {
+      try {
+        setIsLoading(true);
+        const response = await fetch(`${API_URL}/api/tracks`);
+        
+        if (!response.ok) {
+          throw new Error('Failed to load tracks');
+        }
+        
+        const data = await response.json();
+        
+        if (data.success && data.tracks) {
+          setTracks(data.tracks.map(track => ({
+            ...track,
+            artwork: track.artwork || 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400'
+          })));
+          console.log(`Loaded ${data.tracks.length} tracks from server`);
+        }
+      } catch (error) {
+        console.error('Failed to load tracks:', error);
+        // Load demo tracks if server unavailable
+        setTracks([
+          {
+            id: 1,
+            title: 'High Life Anthem',
+            artist: 'Big Dodge',
+            artwork: 'https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=400',
+            audioUrl: 'https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3',
+            duration: 204,
+            plays: 15847,
+            likes: 892,
+            reposts: 234,
+            comments: 156,
+            uploadDate: '2024-01-15',
+            genre: 'Hip Hop',
+            revenue: 2847.50
+          }
+        ]);
+      } finally {
+        setIsLoading(false);
+      }
+    };
+
+    loadTracks();
+  }, [API_URL]);
+
+  // ============================================
+  // AUDIO PLAYER SETUP
+  // ============================================
+  useEffect(() => {
+    const audio = audioRef.current;
+    
+    const updateTime = () => setCurrentTime(audio.currentTime);
+    const updateDuration = () => setDuration(audio.duration);
+    const handleEnded = () => setIsPlaying(false);
+
+    audio.addEventListener('timeupdate', updateTime);
+    audio.addEventListener('loadedmetadata', updateDuration);
+    audio.addEventListener('ended', handleEnded);
+
+    return () => {
+      audio.removeEventListener('timeupdate', updateTime);
+      audio.removeEventListener('loadedmetadata', updateDuration);
+      audio.removeEventListener('ended', handleEnded);
+    };
+  }, []);
+
+  const playTrack = (track) => {
+    const audio = audioRef.current;
+    
+    if (currentTrack?.id === track.id && isPlaying) {
+      audio.pause();
+      setIsPlaying(false);
+    } else {
+      if (currentTrack?.id !== track.id) {
+        audio.src = track.audioUrl;
+        setCurrentTrack(track);
+      }
+      audio.play();
+      setIsPlaying(true);
+    }
+  };
+
+  // ============================================
+  // FILE UPLOAD HANDLER - INTEGRATED WITH BACKEND
+  // ============================================
+  const handleFileSelect = (e) => {
+    const file = e.target.files[0];
+    if (file) {
+      setUploadData({
+        ...uploadData,
+        file: file,
+        fileName: file.name,
+        title: uploadData.title || file.name.replace(/\.[^/.]+$/, '')
+      });
+      console.log('File selected:', file.name);
+    }
+  };
+
+  const handleUpload = async () => {
+    if (!uploadData.title || !uploadData.file) {
+      alert('❌ Please add title and audio file!');
+      return;
+    }
+
+    try {
+      setIsLoading(true);
+      console.log('Starting upload to server...');
+
+      // Create FormData with file and metadata
+      const formData = new FormData();
+      formData.append('audioFile', uploadData.file);
+      formData.append('title', uploadData.title);
+      formData.append('artist', 'Big Dodge');
+      formData.append('genre', uploadData.genre);
+
+      // Upload to backend server
+      const response = await fetch(`${API_URL}/api/upload`, {
+        method: 'POST',
+        body: formData
+      });
+
+      if (!response.ok) {
+        const errorData = await response.json();
+        throw new Error(errorData.message || 'Upload failed');
+      }
+
+      const result = await response.json();
+      console.log('Upload successful:', result);
+
+      // Add track with permanent URL from server
+      const newTrack = {
+        id: result.track.id,
+        title: result.track.title,
+        artist: result.track.artist,
+        audioUrl: result.track.audioUrl,  // PERMANENT URL from Firebase
+        artwork: uploadData.artwork || 'https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=400',
+        duration: 0,
+        plays: 0,
+        likes: 0,
+        reposts: 0,
+        comments: 0,
+        uploadDate: result.track.uploadDate,
+        genre: uploadData.genre,
+        revenue: 0,
+        fileName: uploadData.fileName
+      };
+
+      // Add to tracks list
+      setTracks([newTrack, ...tracks]);
+
+      // Reset form
+      setUploadData({ 
+        title: '', 
+        file: null, 
+        fileName: '', 
+        artwork: null, 
+        genre: 'Hip Hop' 
+      });
+
+      // Navigate to home
+      setCurrentView('home');
+
+      alert('✅ Track uploaded and saved permanently!\n\nYour file is now stored in Firebase and will persist forever.');
+
+    } catch (error) {
+      console.error('Upload error:', error);
+      alert(`❌ Upload failed: ${error.message}\n\nMake sure your backend server is running at ${API_URL}`);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  // ============================================
+  // DELETE TRACK - INTEGRATED WITH BACKEND
+  // ============================================
+  const deleteTrack = async (id) => {
+    if (!confirm('Delete this track permanently?')) return;
+
+    try {
+      setIsLoading(true);
+
+      const response = await fetch(`${API_URL}/api/tracks/${id}`, {
+        method: 'DELETE'
+      });
+
+      if (!response.ok) {
+        throw new Error('Delete failed');
+      }
+
+      // Remove from local state
+      setTracks(tracks.filter(t => t.id !== id));
+
+      // Stop if currently playing
+      if (currentTrack?.id === id) {
+        audioRef.current.pause();
+        setCurrentTrack(null);
+        setIsPlaying(false);
+      }
+
+      alert('✅ Track deleted permanently from server');
+
+    } catch (error) {
+      console.error('Delete error:', error);
+      alert(`❌ Delete failed: ${error.message}`);
+    } finally {
+      setIsLoading(false);
+    }
+  };
+
+  const formatTime = (seconds) => {
+    const mins = Math.floor(seconds / 60);
+    const secs = Math.floor(seconds % 60);
+    return `${mins}:${secs.toString().padStart(2, '0')}`;
+  };
+
+  return (
+    <div className="min-h-screen bg-gray-950 text-white">
+      {/* Loading Overlay */}
+      {isLoading && (
+        <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50">
+          <div className="bg-gray-900 rounded-lg p-6 flex items-center gap-3">
+            <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-green-500"></div>
+            <span className="text-lg">Processing...</span>
+          </div>
+        </div>
+      )}
+
+      {/* Top Navigation */}
+      <nav className="bg-gray-900 border-b border-gray-800 sticky top-0 z-50">
+        <div className="max-w-7xl mx-auto px-4 py-4">
+          <div className="flex items-center justify-between">
+            <div className="flex items-center gap-8">
+              <h1 className="text-2xl font-bold bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent">
+                HIGH LIFE STUDIO
+              </h1>
+              <div className="flex gap-4">
+                <button
+                  onClick={() => setCurrentView('home')}
+                  className={`px-4 py-2 rounded ${currentView === 'home' ? 'bg-green-600' : 'hover:bg-gray-800'}`}
+                >
+                  Stream
+                </button>
+                <button
+                  onClick={() => setCurrentView('library')}
+                  className={`px-4 py-2 rounded ${currentView === 'library' ? 'bg-green-600' : 'hover:bg-gray-800'}`}
+                >
+                  Library
+                </button>
+                <button
+                  onClick={() => setCurrentView('stats')}
+                  className={`px-4 py-2 rounded ${currentView === 'stats' ? 'bg-green-600' : 'hover:bg-gray-800'}`}
+                >
+                  Stats
+                </button>
+              </div>
+            </div>
+            <button
+              onClick={() => setCurrentView('upload')}
+              className="bg-green-600 hover:bg-green-700 px-6 py-2 rounded-full font-semibold flex items-center gap-2"
+            >
+              <Upload className="w-4 h-4" />
+              Upload
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      {/* Main Content */}
+      <div className="max-w-7xl mx-auto px-4 py-8">
+        {/* HOME/STREAM VIEW */}
+        {currentView === 'home' && (
+          <div>
+            <div className="mb-8">
+              <h2 className="text-3xl font-bold mb-2">Your Tracks</h2>
+              <p className="text-gray-400">{tracks.length} tracks • {stats.totalPlays.toLocaleString()} total plays</p>
+            </div>
+
+            {tracks.length === 0 ? (
+              <div className="text-center py-20">
+                <Music className="w-20 h-20 text-gray-600 mx-auto mb-4" />
+                <h3 className="text-2xl font-bold mb-2">No tracks yet</h3>
+                <p className="text-gray-400 mb-6">Upload your first track to get started</p>
+                <button
+                  onClick={() => setCurrentView('upload')}
+                  className="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-lg font-semibold"
+                >
+                  Upload Track
+                </button>
+              </div>
+            ) : (
+              <div className="space-y-4">
+                {tracks.map((track) => (
+                  <div key={track.id} className="bg-gray-900 rounded-lg overflow-hidden hover:bg-gray-850 transition group">
+                    <div className="flex items-center p-4">
+                      {/* Artwork & Play Button */}
+                      <div className="relative flex-shrink-0">
+                        <img src={track.artwork} alt={track.title} className="w-32 h-32 object-cover rounded" />
+                        <button
+                          onClick={() => playTrack(track)}
+                          className="absolute inset-0 flex items-center justify-center bg-black/50 opacity-0 group-hover:opacity-100 transition"
+                        >
+                          {currentTrack?.id === track.id && isPlaying ? (
+                            <Pause className="w-12 h-12 text-green-400" fill="currentColor" />
+                          ) : (
+                            <Play className="w-12 h-12 text-green-400" fill="currentColor" />
+                          )}
+                        </button>
+                      </div>
+
+                      {/* Track Info & Waveform */}
+                      <div className="flex-1 ml-4">
+                        <div className="flex items-start justify-between mb-2">
+                          <div>
+                            <h3 className="text-xl font-bold">{track.title}</h3>
+                            <p className="text-gray-400">{track.artist}</p>
+                          </div>
+                          <div className="flex items-center gap-4 text-sm text-gray-400">
+                            <span className="flex items-center gap-1">
+                              <Play className="w-4 h-4" />
+                              {track.plays?.toLocaleString() || 0}
+                            </span>
+                            <span className="flex items-center gap-1">
+                              <Heart className="w-4 h-4" />
+                              {track.likes?.toLocaleString() || 0}
+                            </span>
+                            <span className="flex items-center gap-1">
+                              <Repeat className="w-4 h-4" />
+                              {track.reposts || 0}
+                            </span>
+                            <span className="flex items-center gap-1">
+                              <MessageCircle className="w-4 h-4" />
+                              {track.comments || 0}
+                            </span>
+                          </div>
+                        </div>
+
+                        {/* Waveform */}
+                        <div className="relative h-16 bg-gray-800 rounded overflow-hidden mb-2">
+                          <div className="flex items-end h-full gap-0.5 px-1">
+                            {waveformData.map((height, i) => (
+                              <div
+                                key={i}
+                                className={`flex-1 rounded-t ${
+                                  currentTrack?.id === track.id && (currentTime / duration) * 100 > i
+                                    ? 'bg-green-500'
+                                    : 'bg-gray-700'
+                                }`}
+                                style={{ height: `${height}%` }}
+                              />
+                            ))}
+                          </div>
+                          {currentTrack?.id === track.id && (
+                            <div
+                              className="absolute top-0 bottom-0 w-0.5 bg-white"
+                              style={{ left: `${(currentTime / duration) * 100}%` }}
+                            />
+                          )}
+                        </div>
+
+                        {/* Actions */}
+                        <div className="flex items-center justify-between">
+                          <div className="flex gap-4">
+                            <button className="text-gray-400 hover:text-green-400 transition">
+                              <Heart className="w-5 h-5" />
+                            </button>
+                            <button className="text-gray-400 hover:text-green-400 transition">
+                              <Repeat className="w-5 h-5" />
+                            </button>
+                            <button className="text-gray-400 hover:text-green-400 transition">
+                              <Share2 className="w-5 h-5" />
+                            </button>
+                            <button className="text-gray-400 hover:text-green-400 transition">
+                              <Download className="w-5 h-5" />
+                            </button>
+                          </div>
+                          <div className="flex gap-2">
+                            <button className="text-gray-400 hover:text-blue-400 transition">
+                              <Edit className="w-5 h-5" />
+                            </button>
+                            <button
+                              onClick={() => deleteTrack(track.id)}
+                              className="text-gray-400 hover:text-red-400 transition"
+                            >
+                              <Trash2 className="w-5 h-5" />
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* STATS VIEW */}
+        {currentView === 'stats' && (
+          <div>
+            <h2 className="text-3xl font-bold mb-8">Analytics Dashboard</h2>
+
+            {/* Overview Stats */}
+            <div className="grid grid-cols-4 gap-4 mb-8">
+              <div className="bg-gray-900 rounded-lg p-6">
+                <div className="flex items-center gap-2 mb-2">
+                  <Play className="w-5 h-5 text-green-400" />
+                  <span className="text-gray-400 text-sm">Total Plays</span>
+                </div>
+                <div className="text-3xl font-bold">{tracks.reduce((sum, t) => sum + (t.plays || 0), 0).toLocaleString()}</div>
+                <div className="text-green-400 text-sm mt-1">↑ {stats.monthlyGrowth}% this month</div>
+              </div>
+
+              <div className="bg-gray-900 rounded-lg p-6">
+                <div className="flex items-center gap-2 mb-2">
+                  <Users className="w-5 h-5 text-green-400" />
+                  <span className="text-gray-400 text-sm">Followers</span>
+                </div>
+                <div className="text-3xl font-bold">{stats.totalFollowers.toLocaleString()}</div>
+                <div className="text-gray-400 text-sm mt-1">Active listeners</div>
+              </div>
+
+              <div className="bg-gray-900 rounded-lg p-6">
+                <div className="flex items-center gap-2 mb-2">
+                  <Heart className="w-5 h-5 text-green-400" />
+                  <span className="text-gray-400 text-sm">Total Likes</span>
+                </div>
+                <div className="text-3xl font-bold">{tracks.reduce((sum, t) => sum + (t.likes || 0), 0).toLocaleString()}</div>
+                <div className="text-gray-400 text-sm mt-1">Across all tracks</div>
+              </div>
+
+              <div className="bg-gray-900 rounded-lg p-6">
+                <div className="flex items-center gap-2 mb-2">
+                  <DollarSign className="w-5 h-5 text-green-400" />
+                  <span className="text-gray-400 text-sm">Total Revenue</span>
+                </div>
+                <div className="text-3xl font-bold">${tracks.reduce((sum, t) => sum + (t.revenue || 0), 0).toLocaleString()}</div>
+                <div className="text-gray-400 text-sm mt-1">All time earnings</div>
+              </div>
+            </div>
+
+            {/* Track Performance */}
+            <div className="bg-gray-900 rounded-lg p-6">
+              <h3 className="text-xl font-bold mb-4">Track Performance</h3>
+              {tracks.length === 0 ? (
+                <p className="text-gray-400 text-center py-8">No tracks yet</p>
+              ) : (
+                <div className="space-y-4">
+                  {tracks.map(track => (
+                    <div key={track.id} className="flex items-center justify-between">
+                      <div className="flex items-center gap-4">
+                        <img src={track.artwork} alt={track.title} className="w-12 h-12 rounded" />
+                        <div>
+                          <div className="font-semibold">{track.title}</div>
+                          <div className="text-sm text-gray-400">{track.uploadDate}</div>
+               
